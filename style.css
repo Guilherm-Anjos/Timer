@@ -13,6 +13,14 @@
     font-size: clamp(40%, 1% + 2vw, 62.5%);
 }
 
+html.light {
+    --text-color: hsl(var(--hue), 5%, 7%);
+    --bg-color: hsl(var(--hue), 40%, 98%);
+    --primary-color: hsl(var(--hue), 100%, 63%);
+    --control-bg-color: hsl(var(--hue), 0%, 14%);
+    font-size: clamp(40%, 1% + 2vw, 62.5%);
+}
+
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
@@ -59,4 +67,13 @@ button {
 
 .secundary{
     color: var(--text-color);
+}
+
+.running ph-play-circle, .running ph ph-timer
+.music-on ph-speaker-none, 
+html:not(.running) ph-pause-circle,
+html:not(.running) ph-stop
+html:not(.music-on) .ph-speaker-high
+{
+    display: none;
 }
