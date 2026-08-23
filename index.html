@@ -6,8 +6,29 @@
     <title>FocusTimer</title>
     <meta name="description" content="Pomodoro Timer">
     <link rel="stylesheet" href="style.css">
+
+     <!-- Carrega a biblioteca de ícones SVG via UNPKG -->
+    <script src="https://unpkg.com"></script>
 </head>
 <body>
+    <div id="app">
+        <button id="startButton">Start
+            <span>Ativar / Desativar Light Mode</span>
+        </button>
+
+        <section id="timer">
+            <span id="minutes">00</span>
+            <span>:</span>
+            <span id="seconds">00</span>
+        </section>
+
+        <section id="controls">
+            <button id="startButton">Start</button>
+            <button id="pauseButton">Pause</button>
+            <button id="resetButton">Reset</button>
+        </section>
+            
+    </div>
     
 </body>
 </html>
